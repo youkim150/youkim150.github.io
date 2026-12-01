@@ -14,11 +14,24 @@
     "text": "Mother Margaret Mary\nUniversity of Alberta\nUniversity of British Columbia"
   },
   {
-    "objectID": "additionalpages/hobbies.html",
-    "href": "additionalpages/hobbies.html",
-    "title": "Hobbies",
+    "objectID": "additionalpages/baking.html",
+    "href": "additionalpages/baking.html",
+    "title": "baking",
     "section": "",
-    "text": "I like to draw and bake things I will only ever make once and never again"
+    "text": "This is my baking page",
+    "crumbs": [
+      "baking"
+    ]
+  },
+  {
+    "objectID": "additionalpages/drawing.html",
+    "href": "additionalpages/drawing.html",
+    "title": "drawing",
+    "section": "",
+    "text": "This is my drawing page",
+    "crumbs": [
+      "drawing"
+    ]
   },
   {
     "objectID": "courses.html",
