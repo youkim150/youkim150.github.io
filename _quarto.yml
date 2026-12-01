@@ -8,6 +8,11 @@ website:
     left:
       - href: index.qmd
         text: Home
+      - courses.qmd
+      - href: additionalpages/hobbies.qmd
+        text: The Hobbies # Change the title of the page
+      - href: additionalpages/side-hustles.qmd
+        text: Extracurriculars # Change the title of the page
 
 format:
   html:

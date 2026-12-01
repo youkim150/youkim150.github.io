@@ -1,11 +1,18 @@
 ---
-title: "youkim150.github.io"
+title: "You-Min Kim"
+
+about:
+  template: jolla
+  image: images/dragon.jpg
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/youkim150
 ---
 
-This is a Quarto website.
+## **Graduate Student at UBC**
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
-
-```{r}
-1 + 1
-```
+### Education
+- Mother Margaret Mary
+- University of Alberta
+- University of British Columbia

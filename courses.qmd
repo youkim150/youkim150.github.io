@@ -1,0 +1,10 @@
+---
+title: "Courses"
+format: html
+---
+
+Courses I've taken at UBC:
+
+- [STAT 545A](https://ubc-stat.github.io/stat545/)
+- [STAT 545B](https://ubc-stat.github.io/stat545/)
+- PATH 547
