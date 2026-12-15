@@ -16,3 +16,9 @@ about:
 - Mother Margaret Mary
 - University of Alberta
 - University of British Columbia
+
+::: {.callout-note}
+## Current research
+
+My graduate research focuses on the gut microbiome of dairy calves, particularly microbial metabolism and its implications for animal health and nutrition.
+:::

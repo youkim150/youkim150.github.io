@@ -1,5 +1,12 @@
 ---
-title: "Side Hustles"
+title: "Extracirriculars"
 format: html
 ---
 
+## About
+
+This page is for my activities outside of formal coursework
+
+## Academic Activities
+
+- Undergraduate student mentorship

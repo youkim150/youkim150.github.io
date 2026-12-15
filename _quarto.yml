@@ -4,6 +4,7 @@ project:
 
 website:
   title: "WELCOME!"
+  favicon: images/letter-y.png
   navbar:
     background: primary
     search: true
@@ -29,8 +30,7 @@ website:
 format:
   html:
     theme:
-      - cosmo
-      - brand
+      - darkly
     css: styles.css
     toc: true
 

@@ -1,6 +1,13 @@
 ---
-title: "drawing"
+title: "Drawing"
+description: "Digital art, character design, and creative illustration."
 format: html
 ---
 
+## About
+
 This is my drawing page
+
+## Interests
+
+I particularly enjoy character and vehicle design

@@ -3,8 +3,13 @@ title: "Courses"
 format: html
 ---
 
-Courses I've taken at UBC:
+## University of British Columbia
 
-- [STAT 545A](https://ubc-stat.github.io/stat545/)
-- [STAT 545B](https://ubc-stat.github.io/stat545/)
-- PATH 547
+Courses I've taken during my graduate studies at UBC:
+
+| Course | Description |
+|:------:|:------------|
+| [STAT 545A](https://ubc-stat.github.io/stat545/) | Data wrangling and visualization |
+| [STAT 545B](https://ubc-stat.github.io/stat545/) | Data science tools and workflows |
+| PATH 547 | Molecular biology and laboratory techniques |
+: 

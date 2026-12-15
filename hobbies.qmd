@@ -1,0 +1,13 @@
+---
+title: "Hobbies"
+format: html
+listing:
+  contents:
+    - additionalpages/drawing.qmd
+    - additionalpages/baking.qmd
+  type: default
+  fields: [title, description]
+  sort: "title asc"
+---
+
+Outside of my academic studies, I enjoy several creative hobbies
