@@ -1,6 +1,6 @@
 ---
 title: "Drawing"
-description: "Digital art, character design, and creative illustration."
+description: "Digital art for illustrations and character design."
 format: html
 ---
 

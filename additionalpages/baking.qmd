@@ -1,6 +1,6 @@
 ---
 title: "Baking"
-description: "Exploring baking recipies"
+description: "Exploring baking recipes"
 format: html
 ---
 
@@ -10,4 +10,4 @@ This is my baking page
 
 ## Recipies
 
-This page is dedicated to recipies I happen to have written for my baking projects.
+This page is dedicated to recipes I happen to have written for my baking projects.

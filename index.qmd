@@ -1,9 +1,10 @@
 ---
 title: "You-Min Kim"
+toc: false
 
 about:
   template: jolla
-  image: images/dragon.jpg
+  image: images/glasses_and_smile.jpg
   links:
     - icon: github
       text: Github
@@ -13,9 +14,11 @@ about:
 ## **Graduate Student at UBC**
 
 ### Education
-- Mother Margaret Mary
-- University of Alberta
-- University of British Columbia
+**University of British Columbia**
+
+**University of Alberta**
+
+**Mother Margaret Mary High School**
 
 ::: {.callout-note}
 ## Current research

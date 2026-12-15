@@ -5,7 +5,7 @@ listing:
   contents:
     - additionalpages/drawing.qmd
     - additionalpages/baking.qmd
-  type: default
+  type: grid
   fields: [title, description]
   sort: "title asc"
 ---

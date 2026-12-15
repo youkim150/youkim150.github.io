@@ -1,5 +1,5 @@
 ---
-title: "Extracirriculars"
+title: "Extracurriculars"
 format: html
 ---
 

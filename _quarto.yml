@@ -4,7 +4,7 @@ project:
 
 website:
   title: "WELCOME!"
-  favicon: images/letter-y.png
+  favicon: images/my-y.png
   navbar:
     background: primary
     search: true
@@ -13,26 +13,34 @@ website:
         text: " "
         icon: house-door-fill
       - courses.qmd
-      - sidebar:hobbies
+      - text: Hobbies
+        menu:
+          - href: hobbies.qmd
+            text: All Hobbies
+          - href: additionalpages/drawing.qmd
+            text: Drawing
+          - href: additionalpages/baking.qmd
+            text: Baking
+      # - sidebar:hobbies
       - href: additionalpages/side-hustles.qmd
         text: Extracurriculars # Change the title of the page
 
-  sidebar:
-    - id: hobbies
-      title: "Hobbies"
-      style: "docked"
-      background: light
-      collapse-level: 2
-      contents: 
-        - additionalpages/drawing.qmd
-        - additionalpages/baking.qmd
+  # sidebar:
+  #   - id: hobbies
+  #     title: "Hobbies"
+  #     style: "docked"
+  #     background: light
+  #     collapse-level: 2
+  #     contents: 
+  #       - additionalpages/drawing.qmd
+  #       - additionalpages/baking.qmd
 
 format:
   html:
     theme:
       - darkly
     css: styles.css
-    toc: true
+    toc: false
 
 
 
